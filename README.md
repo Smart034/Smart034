@@ -9,6 +9,15 @@ I'm a Marine Corps veteran and investigative professional with a B.S. in Cyberse
 | **[Linux Security Auditor](https://github.com/Smart034/linux-security-auditor)** | Python-based SSH configuration auditing and automated testing. |
 | **[Phishing Incident Response](https://github.com/Smart034/phishing-incident-response)** | Enterprise incident investigation, technical remediation, and validation in a simulated environment. |
 
+### 🚧 In Development
+
+- **Enterprise Security Monitoring & Detection Engineering** — Developing a Splunk-based environment for log analysis, threat detection, behavioral analytics, and incident investigation.
+
+### Planned Projects
+
+- **Vulnerability Management & Remediation** — Vulnerability assessment, risk prioritization, remediation, and validation.
+- **Threat Intelligence Automation** — Python-based IOC enrichment, threat intelligence integration, and automated reporting.
+
 ## Technical Focus
 
 - Infrastructure security, Linux administration, and vulnerability remediation
