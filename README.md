@@ -1,36 +1,36 @@
 # Hi, I'm Stephanie 👋
 
-I'm a Marine Corps veteran and investigative professional
-with a B.S. in Cybersecurity and Information Assurance,
-transitioning into cybersecurity and security engineering.
-
-## Technical Focus
-
-- Infrastructure security and Linux administration
-- Vulnerability assessment and remediation
-- Security monitoring and incident response
-- Security automation and scripting
-- Virtualization, networking, and containerized services
-
-## Education & Certifications
-
-**B.S. Cybersecurity & Information Assurance**  
-Western Governors University
-
-**B.A. English**  
-University of California Riverside
-
-- CompTIA Security+, CySA+, PenTest+
-- CompTIA A+, Network+, Project+, Data+
-- LPI Linux Essentials
-- ITIL 4 Foundation
+I'm a Marine Corps veteran and investigative professional with a B.S. in Cybersecurity and Information Assurance. My technical interests include infrastructure security, incident response, Linux administration, and security automation.
 
 ## Featured Projects
 
-- **[Linux Security Auditor](https://github.com/Smart034/linux-security-auditor)** — Python-based SSH configuration auditing and automated testing.
+| Project | Description |
+| :--- | :--- |
+| **[Linux Security Auditor](https://github.com/Smart034/linux-security-auditor)** | Python-based SSH configuration auditing and automated testing. |
+| **[Phishing Incident Response](https://github.com/Smart034/phishing-incident-response)** | Enterprise incident investigation, technical remediation, and validation in a simulated environment. |
 
-- **[Phishing Incident Response](https://github.com/Smart034/phishing-incident-response)** — Enterprise incident investigation, technical remediation, and security validation in a simulated environment.
+## Technical Focus
 
-## Outside of Technology
+- Infrastructure security, Linux administration, and vulnerability remediation
+- Security monitoring, incident response, and investigative analysis
+- Security automation, scripting, virtualization, networking, and containerized services
 
-Hockey (Go Ducks!), astrophotography, and gaming.
+## Education & Certifications
+
+**B.S. Cybersecurity & Information Assurance** — Western Governors University
+
+**B.A. English** — University of California, Riverside
+
+**CompTIA:** Security+, CySA+, PenTest+, A+, Network+, Project+, Data+
+
+**Additional certifications:** LPI Linux Essentials, ITIL 4 Foundation
+
+---
+
+**Outside of technology:** Hockey (Go Ducks!), astrophotography, and gaming.
+<p align="left">
+  <img src="Processed jupiter part two.JPEG" width="150" alt="Jupiter">
+  <img src="2026-12-19_Saturn_2xBarlow_P20_4Stack_WinJUPOS_WS_v2.PNG" width="150" alt="Saturn">
+  <img src="Moon_Final.JPEG" width="150" alt="Moon">
+</p>
+Jupiter, Saturn, and the Moon — captured and processed using my own telescope and imaging equipment.
