@@ -25,9 +25,11 @@ University of California Riverside
 - LPI Linux Essentials
 - ITIL 4 Foundation
 
-## Current Projects
+## Featured Projects
 
-- Linux Security Configuration Auditor *(In development)*
+- **[Linux Security Auditor](https://github.com/Smart034/linux-security-auditor)** — Python-based SSH configuration auditing and automated testing.
+
+- **[Phishing Incident Response](https://github.com/Smart034/phishing-incident-response)** — Enterprise incident investigation, technical remediation, and security validation in a simulated environment.
 
 ## Outside of Technology
 
